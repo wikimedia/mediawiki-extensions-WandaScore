@@ -1,0 +1,33 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wandascore-desc": "Wanda توسیع ورت کے AI بنیاد ورقہ معیار سکورنگ تے جائزہ نظام",
+	"wandascore-tile-title": "WandaScore",
+	"wandascore-tile-loading": "لوڈ تھیندے...",
+	"wandascore-tile-error": "سکور لوڈ کرݨ وچ خرابی",
+	"wandascore-tile-click-details": "تفصیلی جائزہ ݙیکھݨ کیتے کلک کرو",
+	"wandascore-review-title": "WandaScore جائزہ کیتے",
+	"wandascore-review-loading": "ورقہ مواد دا تجزیہ تھیندے... ایندے وچ کجھ منٹ لڳ سڳدن۔",
+	"wandascore-review-error": "جائزہ لوڈ کرݨ ممکن کائنی۔ مہربانی کر کے ٻیا کوشش کرو۔",
+	"wandascore-review-score-label": "مجموعی سکور",
+	"wandascore-review-refresh": "سکور تازہ کرو",
+	"wandascore-review-timestamp": "چھیڑکی واری جائزہ گھدا ڳیا",
+	"wandascore-review-bias-label": "تعصب لبھݨ",
+	"wandascore-review-llm-label": "انسان دا لکھیا مواد",
+	"wandascore-review-language-label": "زبان معیار",
+	"wandascore-review-grammar-label": "گرامر تے ہجے",
+	"wandascore-review-conciseness-label": "مختصر",
+	"wandascore-form-legend": "جائزے کیتے ورقہ چݨو",
+	"wandascore-form-page-label": "ورقہ عنوان",
+	"wandascore-form-submit": "جائزہ ݙیکھو",
+	"wandascore-error-page-not-found": "ورقہ \"$1\" کائنی لبھیا",
+	"wandascore-error-generation-failed": "سکور بݨاوݨ وچ ناکامی۔ مہربانی کر کے یقینی بݨاؤ جو Wanda توسیع درست طریقے نال ترتیب ݙتی ڳئی ہے۔",
+	"apihelp-wandascore-summary": "وکی صفحے کیتے WandaScore گھنو",
+	"apihelp-wandascore-param-page": "سکور کرݨ آلے صفحے دا عنوان",
+	"apihelp-wandascore-param-refresh": "کیش قدر ورتݨ دے بدلے سکور زبردستی تازہ کرو",
+	"apihelp-wandascore-example-1": "مکھ صفحے دا سکور گھنو",
+	"apihelp-wandascore-example-2": "مکھ صفحے دا تازہ سکور گھنو"
+}
